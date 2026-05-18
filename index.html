@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Collab Sphere</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="logo">Collab Sphere</div>
+
+    <nav>
+
+      <ul>
+
+        <li>
+          <a href="#" onclick="showSection('home')">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#" onclick="showSection('features')">
+            Features
+          </a>
+        </li>
+
+        <li>
+          <a href="#" onclick="showSection('contact')">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- HOME SECTION -->
+
+  <section id="home" class="hero page-section">
+
+    <div class="hero-text">
+
+      <h1>
+        Collaborate Smarter with
+        <span>Collab Sphere</span>
+      </h1>
+
+      <p>
+        A modern digital collaboration platform for teamwork,
+        communication, and project management.
+      </p>
+
+      <div class="buttons">
+
+        <a href="#" class="btn primary">
+          Get Started
+        </a>
+
+        <a href="#" class="btn secondary" onclick="showSection('features')">
+          Explore Features
+        </a>
+
+      </div>
+
+    </div>
+
+    <div class="hero-image">
+
+      <div class="hero-card">
+
+        <h3>📌 Active Workspace</h3>
+
+        <div class="task">
+          <strong>UI Design Project</strong>
+          <p>Team collaboration ongoing...</p>
+        </div>
+
+        <div class="task">
+          <strong>Task Progress</strong>
+          <p>75% completed</p>
+        </div>
+
+        <div class="task">
+          <strong>Upcoming Meeting</strong>
+          <p>Tomorrow • 10:00 AM</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES SECTION -->
+
+  <section id="features" class="features page-section hidden-section">
+
+    <h2 class="section-title">
+      Powerful Features
+    </h2>
+
+    <div class="feature-grid">
+
+      <div class="feature-card">
+
+        <div class="icon">💬</div>
+
+        <h3>Real-Time Chat</h3>
+
+        <p>
+          Communicate instantly with teammates.
+        </p>
+
+      </div>
+
+      <div class="feature-card">
+
+        <div class="icon">📂</div>
+
+        <h3>File Sharing</h3>
+
+        <p>
+          Upload and manage resources securely.
+        </p>
+
+      </div>
+
+      <div class="feature-card">
+
+        <div class="icon">📋</div>
+
+        <h3>Task Management</h3>
+
+        <p>
+          Track project progress and deadlines.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section id="contact" class="contact-section page-section hidden-section">
+
+    <h2 class="section-title">
+      Contact Us
+    </h2>
+
+    <div class="contact-container">
+
+      <!-- CONTACT INFO -->
+
+      <div class="contact-info">
+
+        <h3>Get in Touch</h3>
+
+        <p>Email: yourmail@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Location: India</p>
+
+      </div>
+
+      <!-- CONTACT FORM -->
+
+      <form class="contact-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" rows="6" required></textarea>
+
+        <button type="submit" class="contact-btn">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- LOGIN SIGNUP MODAL -->
+
+  <div class="auth-modal" id="authModal">
+
+    <div class="auth-box">
+
+      <span class="close-btn" onclick="closeModal()">
+        &times;
+      </span>
+
+      <div class="auth-tabs">
+
+        <button class="tab-btn active" onclick="showLogin()" id="loginTab">
+          Login
+        </button>
+
+        <button class="tab-btn" onclick="showSignup()" id="signupTab">
+          Signup
+        </button>
+
+      </div>
+
+      <!-- LOGIN -->
+
+      <form id="loginForm" class="auth-form">
+
+        <h2>Welcome Back</h2>
+
+        <input type="email" placeholder="Enter Email" required>
+
+        <input type="password" placeholder="Enter Password" required>
+
+        <button type="submit" class="auth-submit">
+          Login
+        </button>
+
+      </form>
+
+      <!-- SIGNUP -->
+
+      <form id="signupForm" class="auth-form hidden">
+
+        <h2>Create Account</h2>
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Enter Email" required>
+
+        <input type="password" placeholder="Create Password" required>
+
+        <select required>
+
+          <option value="">
+            Select Role
+          </option>
+
+          <option>Student</option>
+
+          <option>Team Leader</option>
+
+          <option>Mentor</option>
+
+        </select>
+
+        <button type="submit" class="auth-submit">
+          Create Account
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 Collab Sphere
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
